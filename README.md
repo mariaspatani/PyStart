@@ -338,14 +338,7 @@ Configure the required Supabase environment variables in the deployment platform
 
 ---
 
-## 👩‍💻 Author
 
-**Maria S. Patani**
-
-- GitHub: [@mariaspatani](https://github.com/mariaspatani)
-- Project Repository: [PyStart](https://github.com/mariaspatani/PyStart)
-
----
 
 <p align="center">
   <strong>🐍 Start Small. Code More. Grow with PyStart!</strong>
